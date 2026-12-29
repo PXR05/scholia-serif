@@ -1,0 +1,610 @@
+{
+  "datasets": {
+    "train_rows": 26196,
+    "val_rows": 8732,
+    "test_rows": 8733,
+    "sources": {
+      "cheat_human": 9237,
+      "raid_ai": 6300,
+      "cheat_gen": 4800,
+      "cheat_polish": 4800,
+      "raid_human": 1059
+    }
+  },
+  "method_comparison_val": {
+    "log_odds_z": {
+      "n_phrases": 300,
+      "min_hits": 1,
+      "overall_tpr": 0.7164,
+      "overall_fpr": 0.111,
+      "by_source": {
+        "cheat_gen": 0.845,
+        "cheat_human": 0.1049,
+        "cheat_polish": 0.4537,
+        "raid_ai": 0.8186,
+        "raid_human": 0.1643
+      },
+      "raid_by_model": {
+        "chatgpt": 0.97,
+        "cohere-chat": 0.7,
+        "gpt3": 0.3367,
+        "gpt4": 0.9167,
+        "llama-chat": 0.9867,
+        "mistral-chat": 0.92,
+        "mpt-chat": 0.9
+      }
+    },
+    "naive_bayes_llr": {
+      "n_phrases": 300,
+      "min_hits": 1,
+      "overall_tpr": 0.5087,
+      "overall_fpr": 0.0245,
+      "by_source": {
+        "cheat_gen": 0.5887,
+        "cheat_human": 0.0218,
+        "cheat_polish": 0.2231,
+        "raid_ai": 0.6652,
+        "raid_human": 0.0482
+      },
+      "raid_by_model": {
+        "chatgpt": 0.87,
+        "cohere-chat": 0.5033,
+        "gpt3": 0.0967,
+        "gpt4": 0.77,
+        "llama-chat": 0.93,
+        "mistral-chat": 0.74,
+        "mpt-chat": 0.7467
+      }
+    },
+    "l1_logreg": {
+      "n_phrases": 20,
+      "min_hits": 1,
+      "overall_tpr": 0.2042,
+      "overall_fpr": 0.014,
+      "by_source": {
+        "cheat_gen": 0.1644,
+        "cheat_human": 0.014,
+        "cheat_polish": 0.1537,
+        "raid_ai": 0.2729,
+        "raid_human": 0.0142
+      },
+      "raid_by_model": {
+        "chatgpt": 0.2067,
+        "cohere-chat": 0.2867,
+        "gpt3": 0.13,
+        "gpt4": 0.2533,
+        "llama-chat": 0.5433,
+        "mistral-chat": 0.3033,
+        "mpt-chat": 0.1867
+      }
+    }
+  },
+  "selected_greedy_val": {
+    "n_phrases": 375,
+    "min_hits": 1,
+    "overall_tpr": 0.4894,
+    "overall_fpr": 0.0,
+    "by_source": {
+      "cheat_gen": 0.6006,
+      "cheat_human": 0.0,
+      "cheat_polish": 0.2219,
+      "raid_ai": 0.6086,
+      "raid_human": 0.0
+    },
+    "raid_by_model": {
+      "chatgpt": 0.79,
+      "cohere-chat": 0.4733,
+      "gpt3": 0.13,
+      "gpt4": 0.6333,
+      "llama-chat": 0.9233,
+      "mistral-chat": 0.6633,
+      "mpt-chat": 0.6467
+    }
+  },
+  "selected_greedy_test_1hit": {
+    "n_phrases": 375,
+    "min_hits": 1,
+    "overall_tpr": 0.4915,
+    "overall_fpr": 0.0274,
+    "by_source": {
+      "cheat_gen": 0.6062,
+      "cheat_human": 0.026,
+      "cheat_polish": 0.2194,
+      "raid_ai": 0.6114,
+      "raid_human": 0.0395
+    },
+    "raid_by_model": {
+      "chatgpt": 0.7767,
+      "cohere-chat": 0.51,
+      "gpt3": 0.09,
+      "gpt4": 0.6733,
+      "llama-chat": 0.9067,
+      "mistral-chat": 0.6667,
+      "mpt-chat": 0.6567
+    }
+  },
+  "selected_greedy_test_2hit": {
+    "n_phrases": 375,
+    "min_hits": 2,
+    "overall_tpr": 0.2181,
+    "overall_fpr": 0.0012,
+    "by_source": {
+      "cheat_gen": 0.265,
+      "cheat_human": 0.0013,
+      "cheat_polish": 0.0437,
+      "raid_ai": 0.3152,
+      "raid_human": 0.0
+    },
+    "raid_by_model": {
+      "chatgpt": 0.4233,
+      "cohere-chat": 0.17,
+      "gpt3": 0.0067,
+      "gpt4": 0.35,
+      "llama-chat": 0.63,
+      "mistral-chat": 0.32,
+      "mpt-chat": 0.3067
+    }
+  },
+  "top_30_phrases": [
+    {
+      "phrase": "important implications",
+      "tier": 1,
+      "suggestion": "state effect",
+      "ai_count": 525,
+      "human_count": 0,
+      "lift": 3301.99,
+      "log_odds_z": 5.86,
+      "l1_coef": 2.353,
+      "in_kobak": false,
+      "marginal_gain": 525,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "provides valuable insights",
+      "tier": 1,
+      "suggestion": "shows",
+      "ai_count": 282,
+      "human_count": 0,
+      "lift": 1773.68,
+      "log_odds_z": 5.22,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 274,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "significant implications",
+      "tier": 1,
+      "suggestion": "state effect",
+      "ai_count": 256,
+      "human_count": 0,
+      "lift": 1610.16,
+      "log_odds_z": 5.12,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 252,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "potential to revolutionize",
+      "tier": 1,
+      "suggestion": "state impact",
+      "ai_count": 145,
+      "human_count": 0,
+      "lift": 912.05,
+      "log_odds_z": 4.54,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 138,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "contributes to the development",
+      "tier": 1,
+      "suggestion": "be specific",
+      "ai_count": 124,
+      "human_count": 0,
+      "lift": 779.97,
+      "log_odds_z": 4.38,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 114,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "provides a valuable contribution",
+      "tier": 1,
+      "suggestion": "be specific",
+      "ai_count": 120,
+      "human_count": 0,
+      "lift": 754.82,
+      "log_odds_z": 4.35,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 112,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "contributes to the field",
+      "tier": 1,
+      "suggestion": "be specific",
+      "ai_count": 103,
+      "human_count": 0,
+      "lift": 647.9,
+      "log_odds_z": 4.2,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 101,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "potential to significantly improve",
+      "tier": 1,
+      "suggestion": "quantify",
+      "ai_count": 112,
+      "human_count": 0,
+      "lift": 704.5,
+      "log_odds_z": 4.28,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 99,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "study highlights the importance",
+      "tier": 1,
+      "suggestion": "shows",
+      "ai_count": 103,
+      "human_count": 0,
+      "lift": 647.9,
+      "log_odds_z": 4.2,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 92,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "a significant advancement",
+      "tier": 1,
+      "suggestion": "quantify gain",
+      "ai_count": 119,
+      "human_count": 0,
+      "lift": 748.53,
+      "log_odds_z": 4.34,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 91,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "proposed approach utilizes",
+      "tier": 1,
+      "suggestion": "uses",
+      "ai_count": 95,
+      "human_count": 0,
+      "lift": 597.58,
+      "log_odds_z": 4.11,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 84,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "more accurate and efficient",
+      "tier": 1,
+      "suggestion": "cite metrics",
+      "ai_count": 105,
+      "human_count": 0,
+      "lift": 660.48,
+      "log_odds_z": 4.22,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 79,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "authors demonstrate",
+      "tier": 1,
+      "suggestion": "shows",
+      "ai_count": 108,
+      "human_count": 0,
+      "lift": 679.35,
+      "log_odds_z": 4.24,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 77,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "study contributes",
+      "tier": 1,
+      "suggestion": "be specific",
+      "ai_count": 123,
+      "human_count": 0,
+      "lift": 773.68,
+      "log_odds_z": 4.38,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 74,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "the paper highlights",
+      "tier": 1,
+      "suggestion": "shows",
+      "ai_count": 84,
+      "human_count": 0,
+      "lift": 528.4,
+      "log_odds_z": 3.99,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 72,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "provides a comprehensive overview",
+      "tier": 1,
+      "suggestion": "summarizes",
+      "ai_count": 79,
+      "human_count": 0,
+      "lift": 496.96,
+      "log_odds_z": 3.93,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 66,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "the method involves",
+      "tier": 1,
+      "suggestion": "describe steps",
+      "ai_count": 72,
+      "human_count": 0,
+      "lift": 452.93,
+      "log_odds_z": 3.83,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 65,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "the proposed method combines",
+      "tier": 1,
+      "suggestion": "describe steps",
+      "ai_count": 75,
+      "human_count": 0,
+      "lift": 471.8,
+      "log_odds_z": 3.88,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 61,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "providing insights",
+      "tier": 1,
+      "suggestion": "showing",
+      "ai_count": 93,
+      "human_count": 0,
+      "lift": 585.01,
+      "log_odds_z": 4.09,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 58,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "utilizes a combination",
+      "tier": 1,
+      "suggestion": "use",
+      "ai_count": 72,
+      "human_count": 0,
+      "lift": 452.93,
+      "log_odds_z": 3.83,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 54,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "presents a comprehensive study",
+      "tier": 1,
+      "suggestion": "summarize",
+      "ai_count": 61,
+      "human_count": 0,
+      "lift": 383.75,
+      "log_odds_z": 3.67,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 52,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "valuable resource for researchers",
+      "tier": 1,
+      "suggestion": "rephrase",
+      "ai_count": 67,
+      "human_count": 0,
+      "lift": 421.48,
+      "log_odds_z": 3.76,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 51,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "opens up new possibilities",
+      "tier": 1,
+      "suggestion": "enable",
+      "ai_count": 58,
+      "human_count": 0,
+      "lift": 364.88,
+      "log_odds_z": 3.62,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 49,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "explores the concept",
+      "tier": 1,
+      "suggestion": "examine",
+      "ai_count": 62,
+      "human_count": 0,
+      "lift": 390.04,
+      "log_odds_z": 3.68,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 49,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "applications in fields",
+      "tier": 1,
+      "suggestion": "rephrase",
+      "ai_count": 68,
+      "human_count": 0,
+      "lift": 427.77,
+      "log_odds_z": 3.78,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 48,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "findings highlight",
+      "tier": 1,
+      "suggestion": "shows",
+      "ai_count": 56,
+      "human_count": 0,
+      "lift": 352.3,
+      "log_odds_z": 3.58,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 48,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "the paper examines",
+      "tier": 1,
+      "suggestion": "examine",
+      "ai_count": 55,
+      "human_count": 0,
+      "lift": 346.01,
+      "log_odds_z": 3.56,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 47,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "study highlights the potential",
+      "tier": 1,
+      "suggestion": "shows",
+      "ai_count": 49,
+      "human_count": 0,
+      "lift": 308.28,
+      "log_odds_z": 3.45,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 47,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "study demonstrates the potential",
+      "tier": 1,
+      "suggestion": "shows",
+      "ai_count": 59,
+      "human_count": 0,
+      "lift": 371.17,
+      "log_odds_z": 3.63,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 46,
+      "marginal_fp": 0
+    },
+    {
+      "phrase": "paper also explores",
+      "tier": 1,
+      "suggestion": "examine",
+      "ai_count": 65,
+      "human_count": 0,
+      "lift": 408.91,
+      "log_odds_z": 3.73,
+      "l1_coef": 0.0,
+      "in_kobak": false,
+      "marginal_gain": 44,
+      "marginal_fp": 0
+    }
+  ],
+  "harfbuzz_verified": {
+    "n_test_abstracts": 8733,
+    "ttf_bytes": 539036,
+    "woff2_bytes": 167892,
+    "ms_per_abstract": 0.535,
+    "words_per_sec": 280595,
+    "min_1_flag_all": {
+      "overall_tpr": 0.5647,
+      "ai_generated_tpr": 0.6695,
+      "overall_fpr": 0.0419,
+      "by_source": {
+        "cheat_gen": 0.6731,
+        "cheat_human": 0.0409,
+        "cheat_polish": 0.3225,
+        "raid_ai": 0.6667,
+        "raid_human": 0.0508
+      },
+      "raid_by_model": {
+        "chatgpt": 0.8333,
+        "cohere-chat": 0.53,
+        "gpt3": 0.0933,
+        "gpt4": 0.7967,
+        "llama-chat": 0.96,
+        "mistral-chat": 0.7267,
+        "mpt-chat": 0.7267
+      }
+    },
+    "min_1_flag_tier1_only": {
+      "overall_tpr": 0.4755,
+      "ai_generated_tpr": 0.5843,
+      "overall_fpr": 0.0265,
+      "by_source": {
+        "cheat_gen": 0.6006,
+        "cheat_human": 0.0257,
+        "cheat_polish": 0.2238,
+        "raid_ai": 0.5719,
+        "raid_human": 0.0339
+      },
+      "raid_by_model": {
+        "chatgpt": 0.77,
+        "cohere-chat": 0.32,
+        "gpt3": 0.0833,
+        "gpt4": 0.6667,
+        "llama-chat": 0.8967,
+        "mistral-chat": 0.6167,
+        "mpt-chat": 0.65
+      }
+    },
+    "min_2_flags_all": {
+      "overall_tpr": 0.2579,
+      "ai_generated_tpr": 0.3357,
+      "overall_fpr": 0.0041,
+      "by_source": {
+        "cheat_gen": 0.2963,
+        "cheat_human": 0.0045,
+        "cheat_polish": 0.0781,
+        "raid_ai": 0.3657,
+        "raid_human": 0.0
+      },
+      "raid_by_model": {
+        "chatgpt": 0.47,
+        "cohere-chat": 0.1933,
+        "gpt3": 0.0067,
+        "gpt4": 0.4333,
+        "llama-chat": 0.7567,
+        "mistral-chat": 0.3667,
+        "mpt-chat": 0.3333
+      }
+    }
+  }
+}

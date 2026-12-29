@@ -1,0 +1,15 @@
+[project]
+name = "scholia-serif"
+version = "1.0.0"
+description = "Pure OpenType serif typeface that flags common AI writing patterns and emits inline edit cues."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "brotli>=1.1.0",
+    "fonttools>=4.55.0",
+    "numpy>=2.0.0",
+    "pandas>=2.2.0",
+    "pyarrow>=18.0.0",
+    "requests>=2.32.0",
+    "scikit-learn>=1.5.0",
+]
