@@ -79,7 +79,7 @@ uv run scripts/eval_font.py
 
 ## Files
 
-- `index.html`: static specimen page and type tester
+- `docs/index.html`: static specimen page and type tester
 - `dist/`: compiled fonts (`ScholiaSerif.ttf`, `ScholiaSerif.woff2`), phrase/soft-word lists, and benchmark report
 - `scripts/train_phrases.py`: phrase and soft-pair selection
 - `scripts/build_font.py`: `COLRv0` and `GSUB` font compiler
